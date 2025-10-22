@@ -1,2 +1,2 @@
-Salut à tous
+Bibliographie commune:
 
